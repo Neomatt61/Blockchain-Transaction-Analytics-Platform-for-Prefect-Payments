@@ -220,7 +220,6 @@
     false
   )
 )
-
 ;; Update category analytics
 (define-private (update-category-analytics (category (string-ascii 32)) (amount uint))
   (let (
