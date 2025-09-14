@@ -146,7 +146,6 @@
     analytics-enabled: (var-get analytics-enabled)
   }
 )
-
 ;; Calculate transaction fee
 (define-read-only (calculate-fee (amount uint))
   (/ (* amount (var-get platform-fee-rate)) u10000)
