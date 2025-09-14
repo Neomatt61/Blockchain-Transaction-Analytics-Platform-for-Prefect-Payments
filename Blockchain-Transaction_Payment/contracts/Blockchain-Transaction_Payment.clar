@@ -239,7 +239,6 @@
     )
   )
 )
-
 ;; Update daily metrics using sequence ranges
 (define-private (update-daily-metrics (amount uint) (fee uint))
   (let (
