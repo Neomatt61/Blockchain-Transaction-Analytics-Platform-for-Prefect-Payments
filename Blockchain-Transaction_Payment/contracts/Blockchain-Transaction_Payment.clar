@@ -345,7 +345,6 @@
     (ok tx-id)
   )
 )
-
 ;; Complete a transaction
 (define-public (complete-transaction (tx-id uint))
   (match (map-get? transactions { tx-id: tx-id })
