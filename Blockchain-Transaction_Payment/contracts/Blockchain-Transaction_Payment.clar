@@ -197,7 +197,6 @@
     )
   )
 )
-
 ;; Calculate risk score based on transaction patterns
 (define-private (calculate-risk-score (user principal) (total-sent uint) (total-received uint))
   (let (
