@@ -71,7 +71,6 @@
     account-status: uint
   }
 )
-
 ;; Daily analytics (using sequence numbers instead of block height)
 (define-map daily-metrics
   { sequence-range: uint }
