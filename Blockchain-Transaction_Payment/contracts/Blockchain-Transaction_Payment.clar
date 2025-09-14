@@ -207,7 +207,6 @@
     (+ volume-risk (+ frequency-risk balance-risk))
   )
 )
-
 ;; Update merchant analytics
 (define-private (update-merchant-analytics (merchant-id (string-ascii 64)) (amount uint))
   (match (map-get? merchants { merchant-id: merchant-id })
