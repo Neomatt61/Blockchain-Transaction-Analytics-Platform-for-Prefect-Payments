@@ -295,7 +295,6 @@
     (ok merchant-id)
   )
 )
-
 ;; Process a payment transaction
 (define-public (process-payment (recipient principal) 
                                (amount uint) 
