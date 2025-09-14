@@ -82,7 +82,6 @@
     fee-revenue: uint
   }
 )
-
 ;; Merchant category analytics
 (define-map category-analytics
   { category: (string-ascii 32) }
